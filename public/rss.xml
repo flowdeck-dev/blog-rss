@@ -32,7 +32,7 @@
       <title>How to stream iOS simulator logs to your AI coding agent</title>
       <link>https://flowdeck.studio/blog/log-streaming</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/log-streaming</guid>
-      <description>Flowdeck CLI streams live iOS simulator logs to Claude Code, Codex, or Cursor so your agent can debug with the app’s actual output.</description>
+      <description>Flowdeck CLI streams live iOS simulator logs to Claude Code, Codex, or OpenCode so your agent can debug with the app’s actual output.</description>
       <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -71,10 +71,10 @@
       <pubDate>Wed, 22 Apr 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>A modern simctl alternative for iOS simulators</title>
+      <title>xcrun simctl alternative: manage iOS simulators by name</title>
       <link>https://flowdeck.studio/blog/a-modern-simctl-alternative-for-managing-ios-simulators</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/a-modern-simctl-alternative-for-managing-ios-simulators</guid>
-      <description>Flowdeck CLI is an alternative to xcrun simctl that lets you boot and erase iOS simulators, install and launch apps, and take screenshots by simulator name, with JSON output for every command.</description>
+      <description>Boot, erase, install, launch and screenshot iOS simulators by name instead of UDID. Flowdeck CLI wraps xcrun simctl with JSON output for every command.</description>
       <pubDate>Thu, 16 Apr 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -85,10 +85,10 @@
       <pubDate>Tue, 14 Apr 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Set up Claude Code and Codex for iOS development</title>
+      <title>How to set up Claude Code for iOS development</title>
       <link>https://flowdeck.studio/blog/how-to-set-up-claude-code-for-ios-development</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/how-to-set-up-claude-code-for-ios-development</guid>
-      <description>Set up Claude Code or Codex for iOS development with Flowdeck CLI so your agent can build, run, and test your app, read its logs, and verify a screen in the simulator.</description>
+      <description>Set up Claude Code or Codex for iOS development with Flowdeck CLI, so the agent builds, runs and tests your app, reads its logs and checks the screen in the simulator.</description>
       <pubDate>Sat, 11 Apr 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
