@@ -5,8 +5,15 @@
     <link>https://flowdeck.studio</link>
     <description>Guides and news on building iOS and macOS apps with AI agents and FlowDeck.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://feed.flowdeck.studio/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How to switch from Conductor to Flowdeck Studio with an existing iOS project</title>
+      <link>https://flowdeck.studio/blog/switch-from-conductor-to-flowdeck-studio</link>
+      <guid isPermaLink="true">https://flowdeck.studio/blog/switch-from-conductor-to-flowdeck-studio</guid>
+      <description>Move an unfinished SwiftUI feature from Conductor to Flowdeck Studio: keep the branch and the open pull request, then run two agents on separate simulators.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Git Worktrees Explained: What iOS Developers Need to Know</title>
       <link>https://flowdeck.studio/blog/git-worktrees</link>
@@ -43,52 +50,52 @@
       <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>iOS simulator management for AI agents</title>
+      <title>Flowdeck Studio</title>
       <link>https://flowdeck.studio/blog/simulator</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/simulator</guid>
-      <description>Flowdeck CLI lets developers, CI scripts, and AI coding agents boot and manage iOS simulators by name without hardcoding machine-specific UDIDs.</description>
+      <description>Flowdeck gives your agent a full Apple development environment: the build system, the simulators, the tests. Done means the app works, and the product calls stay yours.</description>
       <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Two agents, same task, same standards</title>
+      <title>Flowdeck Studio</title>
       <link>https://flowdeck.studio/blog/two-agents-same-task-two-different-standards</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/two-agents-same-task-two-different-standards</guid>
-      <description>See how two coding agents handled the same iOS task when Flowdeck Studio gave both the same coding standards and captured evidence from their builds, tests, and simulator checks.</description>
+      <description>Flowdeck gives your agent a full Apple development environment: the build system, the simulators, the tests. Done means the app works, and the product calls stay yours.</description>
       <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Why AI agents fail at iOS development</title>
+      <title>Flowdeck Studio</title>
       <link>https://flowdeck.studio/blog/why-your-ai-agent-keeps-failing-at-ios-development</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/why-your-ai-agent-keeps-failing-at-ios-development</guid>
-      <description>Flowdeck helps Claude Code and Codex catch iOS bugs by giving them feedback from builds, tests, simulators, and app logs.</description>
+      <description>Flowdeck gives your agent a full Apple development environment: the build system, the simulators, the tests. Done means the app works, and the product calls stay yours.</description>
       <pubDate>Tue, 05 May 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>MCP vs CLI for AI-powered iOS development</title>
+      <title>Flowdeck Studio</title>
       <link>https://flowdeck.studio/blog/mcp-vs-cli-for-ai-powered-ios-development</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/mcp-vs-cli-for-ai-powered-ios-development</guid>
-      <description>Compare how XcodeBuildMCP and Flowdeck CLI give iOS coding agents access to builds, tests, and simulators, and how each handles tool discovery, agent context, CI, and structured output.</description>
+      <description>Flowdeck gives your agent a full Apple development environment: the build system, the simulators, the tests. Done means the app works, and the product calls stay yours.</description>
       <pubDate>Wed, 22 Apr 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>xcrun simctl alternative: manage iOS simulators by name</title>
+      <title>Flowdeck Studio</title>
       <link>https://flowdeck.studio/blog/a-modern-simctl-alternative-for-managing-ios-simulators</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/a-modern-simctl-alternative-for-managing-ios-simulators</guid>
-      <description>Boot, erase, install, launch and screenshot iOS simulators by name instead of UDID. Flowdeck CLI wraps xcrun simctl with JSON output for every command.</description>
+      <description>Flowdeck gives your agent a full Apple development environment: the build system, the simulators, the tests. Done means the app works, and the product calls stay yours.</description>
       <pubDate>Thu, 16 Apr 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to run iOS tests from the terminal</title>
+      <title>Flowdeck Studio</title>
       <link>https://flowdeck.studio/blog/how-to-run-ios-tests-from-the-terminal</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/how-to-run-ios-tests-from-the-terminal</guid>
-      <description>Use Flowdeck CLI to discover, filter by target, and run iOS unit and UI tests from the terminal, with structured output for CI.</description>
+      <description>Flowdeck gives your agent a full Apple development environment: the build system, the simulators, the tests. Done means the app works, and the product calls stay yours.</description>
       <pubDate>Tue, 14 Apr 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to set up Claude Code for iOS development</title>
+      <title>Flowdeck Studio</title>
       <link>https://flowdeck.studio/blog/how-to-set-up-claude-code-for-ios-development</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/how-to-set-up-claude-code-for-ios-development</guid>
-      <description>Set up Claude Code or Codex for iOS development with Flowdeck CLI, so the agent builds, runs and tests your app, reads its logs and checks the screen in the simulator.</description>
+      <description>Flowdeck gives your agent a full Apple development environment: the build system, the simulators, the tests. Done means the app works, and the product calls stay yours.</description>
       <pubDate>Sat, 11 Apr 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -99,10 +106,10 @@
       <pubDate>Wed, 08 Apr 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Three ways to close the iOS agent loop</title>
+      <title>Flowdeck Studio</title>
       <link>https://flowdeck.studio/blog/three-ways-to-close-the-ios-agent-loop</link>
       <guid isPermaLink="true">https://flowdeck.studio/blog/three-ways-to-close-the-ios-agent-loop</guid>
-      <description>Compare three ways to close the iOS build-run-test loop for Claude Code or Codex, including how Flowdeck CLI gives agents one interface to build, run, and test their changes.</description>
+      <description>Flowdeck gives your agent a full Apple development environment: the build system, the simulators, the tests. Done means the app works, and the product calls stay yours.</description>
       <pubDate>Wed, 01 Apr 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
